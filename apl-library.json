@@ -1,20 +1,20 @@
 {
-  "name": "django_rich",
-  "package": "django-rich",
-  "version": "1.0.0",
-  "title": "مكتبة django_rich — مكتبة django_rich للغة APL للغة APL",
-  "description": "مكتبة django_rich للغة APL. كلمات عربية للغة APL تلف حزمة django_rich.",
-  "entry": "django_rich_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "django-rich"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "django_rich"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-django_rich"
+ "name": "django_rich",
+ "package": "django-rich",
+ "version": "1.0.0",
+ "title": "مكتبة django_rich للغة APL",
+ "description": "مكتبة django_rich للغة APL. كلمات عربية للغة APL تلف حزمة django_rich.",
+ "entry": "django_rich_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "django-rich"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "django_rich"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-django_rich"
 }
